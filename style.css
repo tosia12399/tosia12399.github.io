@@ -1,0 +1,17 @@
+p{
+    color: blue(129, 35, 60);
+    font-size: x-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body{
+    background-color: cornflowerblue;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(xF4zkp.jpg);
+    background-position: center;
+    max-width: 800px; 
+    margin: auto;
+    margin:auto;
+
+}
